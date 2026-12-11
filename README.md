@@ -1,3 +1,6 @@
+> [!TIP]
+> Looking for a modern alternative? Check out [toast-queue](https://toast-queue.js.org) for accessible, customizable toast notifications in modern web apps.
+
 # snackbar
 
 [![npm version](https://img.shields.io/npm/v/snackbar.svg)](https://www.npmjs.com/package/snackbar)
